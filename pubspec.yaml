@@ -1,0 +1,123 @@
+name: learn_english
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_lints: ^5.0.0
+  firebase_core: ^3.13.0
+  firebase_crashlytics: ^4.3.5
+  firebase_remote_config: ^5.1.5
+  flutter_bloc: ^9.1.0
+  equatable: ^2.0.7
+  get_it: ^8.0.3
+  bloc: ^9.0.0
+  go_router: ^14.8.1
+  shared_preferences: ^2.5.3
+  auto_size_text: ^3.0.0
+  http: ^1.2.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  flutter_localizations:
+    sdk: flutter
+  crypto : ^3.0.2
+  intl: ^0.20.2
+  translator : ^1.0.4+1
+  flutter_svg : ^2.2.1
+  pinyin: ^3.1.0
+  stroke_order_animator: ^3.3.0
+  audioplayers: ^6.1.0
+  animated_bottom_navigation_bar: ^1.4.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_tts: ^4.2.0
+  hugeicons : ^1.1.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  sqflite_sqlcipher: ^3.1.0+1
+  sqlite3:
+  just_audio: ^0.9.40
+  cached_network_image: ^3.4.1
+  path_provider: ^2.0.15
+  archive: ^3.3.7
+  provider: ^6.0.5
+  json_annotation: ^4.9.0
+  dio: ^5.9.0
+  retrofit: ^4.7.3
+  connectivity_plus: ^7.0.0
+  logger: ^2.4.0
+  retry: ^3.1.2
+  tflite_flutter: ^0.12.1
+  image: ^4.0.17
+  url_launcher: ^6.3.2
+
+flutter:
+
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+    - assets/icons/
+    - assets/db/
+    - assets/db/json/
+    - assets/sounds/
+    - assets/json/
+    - assets/json/note/
+    - assets/models/
+
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Nunito-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Nunito-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Nunito-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-Bold.ttf
+          weight: 700
+    - family: MaShanZheng
+      fonts:
+        - asset: assets/fonts/MaShanZheng-Regular.ttf
+          weight: 400
+    - family: NotoSansSC
+      fonts:
+        - asset: assets/fonts/NotoSansSC-Light.ttf
+          weight: 300
+        - asset: assets/fonts/NotoSansSC-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansSC-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/NotoSansSC-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/NotoSansSC-Bold.ttf
+          weight: 700
+
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/images/logo.png"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/images/logo.png"
+    icon_size: 48 # min:48, max:256, default: 48
+  macos:
+    generate: true
+    image_path: "assets/images/logo.png"

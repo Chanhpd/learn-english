@@ -1,0 +1,2242 @@
+{
+  "@@locale": "en",
+  "myName": "My name",
+  "hello": "Hello! 👋",
+  "whatToLearnToday": "What shall we learn today?",
+  "continueLearning": "Continue learning! 🚀",
+  "dailyProgressMessage": "You have completed 3/5 lessons today",
+  "continueButton": "Continue",
+  "quickActions": "Quick Actions",
+  "vocabularyCount": "120 words",
+  "pronunciation": "Pronunciation",
+  "pronunciationCount": "8 lessons",
+  "weeklyProgress": "Weekly Progress",
+  "weeklyProgressCount": "5/7 days",
+  "learningTime": "Learning time: 2h 30p",
+  "goal": "Goal: 3h 30p",
+  "recentLessons": "Recent Lessons",
+  "seeAll": "See all",
+  "unit1Greetings": "Unit 1: Greetings",
+  "unit2Family": "Unit 2: Family",
+  "home": "Home",
+  "learning": "Learning",
+  "practice": "Practice",
+  "game": "Game",
+  "learningPage": "Learning",
+  "practicePage": "Practice",
+  "gamePage": "Game",
+  "profilePage": "Profile",
+  "inDevelopment": "In development...",
+  "englishLearning": "English Learning",
+  "easyEnglishLearning": "Learn English easily",
+  "unlockPrevious": "Complete previous modules to unlock",
+  "listening": "Listening",
+  "speaking": "Speaking",
+  "reading": "Reading",
+  "writing": "Writing",
+  "overallProgress": "Overall Progress",
+  "@overallProgress": {
+    "description": "Overall learning progress label"
+  },
+  "totalLessons": "Lessons",
+  "@totalLessons": {
+    "description": "Total lessons completed label"
+  },
+  "timeSpent": "Time",
+  "@timeSpent": {
+    "description": "Time spent learning label"
+  },
+  "currentStreak": "Streak",
+  "@currentStreak": {
+    "description": "Current streak label"
+  },
+  "streak": "Streak",
+  "@streak": {
+    "description": "Current learning streak label"
+  },
+  "skillModules": "Skill Modules",
+  "@skillModules": {
+    "description": "Title for skill modules section"
+  },
+  "selectSkill": "Select a skill to practice and improve your English",
+  "@selectSkill": {
+    "description": "Subtitle for skill selection"
+  },
+  "locked": "Locked",
+  "@locked": {
+    "description": "Status for locked skill modules"
+  },
+  "completedLessons": "Completed",
+  "@completedLessons": {
+    "description": "Completed lessons label"
+  },
+  "listeningDesc": "Improve comprehension through audio content",
+  "@listeningDesc": {
+    "description": "Description for listening skill"
+  },
+  "speakingDesc": "Practice pronunciation and conversation",
+  "@speakingDesc": {
+    "description": "Description for speaking skill"
+  },
+  "readingDesc": "Enhance reading comprehension skills",
+  "@readingDesc": {
+    "description": "Description for reading skill"
+  },
+  "writingDesc": "Develop writing and grammar abilities",
+  "@writingDesc": {
+    "description": "Description for writing skill"
+  },
+  "vocabulary": "Vocabulary",
+  "@vocabulary": {
+    "description": "Vocabulary page title"
+  },
+  "searchVocabulary": "Search vocabulary...",
+  "@searchVocabulary": {
+    "description": "Search vocabulary placeholder"
+  },
+  "all": "All",
+  "@all": {
+    "description": "All tab label"
+  },
+  "favorites": "Favorites",
+  "@favorites": {
+    "description": "Favorites tab label"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button text"
+  },
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Try again button text"
+  },
+  "keyFeatures": "Key Features",
+  "startLearning": "Start Learning",
+  "continueee": "Continue",
+  "register": "Register",
+  "dontHaveAccount": "Don't have an account? ",
+  "alreadyHaveAccount": "Already have an account? ",
+  "forgetPassword": "Forget Password",
+  "resetPassword": "Reset Password",
+  "rememberMe": "Remember Me",
+  "noAccountYet": "No account yet? ",
+  "registerNow": "Register now",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "fullName": "Full Name",
+  "emailPlaceholder": "example@gmail.com",
+  "passwordPlaceholder": "••••••••",
+  "namePlaceholder": "John Doe",
+  "loginTitle": "Login",
+  "registerTitle": "Create Account",
+  "startJourney": "Start your Chinese learning journey",
+  "agreeWith": "I agree with ",
+  "termsOfService": "Terms of Service",
+  "and": " and ",
+  "privacyPolicy": "Privacy Policy",
+  "alreadyHaveAccountQ": "Already have an account? ",
+  "loginNow": "Login",
+  "loginSuccess": "Login successful! Welcome {userName}",
+  "@loginSuccess": {
+    "placeholders": {
+      "userName": {
+        "type": "String"
+      }
+    }
+  },
+  "registerSuccess": "Registration successful! Welcome {userName}",
+  "@registerSuccess": {
+    "placeholders": {
+      "userName": {
+        "type": "String"
+      }
+    }
+  },
+  "pleaseFillEmail": "Please enter your email",
+  "invalidEmail": "Invalid email format",
+  "pleaseFillPassword": "Please enter your password",
+  "passwordTooShort": "Password must be at least 6 characters",
+  "pleaseFillName": "Please enter your name",
+  "nameTooShort": "Name must be at least 2 characters",
+  "pleaseFillConfirmPassword": "Please confirm your password",
+  "passwordMismatch": "Passwords do not match",
+  "incorrectCredentials": "Incorrect email or password",
+  "emailAlreadyExists": "This email is already registered",
+  "pleaseAcceptTerms": "Please accept the terms of service",
+  "errorOccurred": "An error occurred: {error}",
+  "@errorOccurred": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "loginWithGoogle": "Google",
+  "loginWithFacebook": "Facebook",
+  "orLoginWith": "Or login with",
+  "orRegisterWith": "Or register with",
+  "googleLoginFailed": "Google login failed: {error}",
+  "@googleLoginFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "facebookLoginFailed": "Facebook login failed: {error}",
+  "@facebookLoginFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "googleRegisterFailed": "Google registration failed: {error}",
+  "@googleRegisterFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "facebookRegisterFailed": "Facebook registration failed: {error}",
+  "@facebookRegisterFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "learnChineseEasily": "Learn Chinese Easily",
+  "studyChinese": "学习中文",
+  "passwordNotMatch": "Passwords do not match",
+  "logout": "Logout",
+  "logoutConfirm": "Are you sure you want to logout?",
+  "logoutSuccess": "Logout successful",
+  "editProfile": "Edit Profile",
+  "updatePersonalInfo": "Update personal information",
+  "language": "Language",
+  "vietnamese": "Vietnamese",
+  "notifications": "Notifications",
+  "manageNotifications": "Manage your notifications",
+  "security": "Security",
+  "changePasswordAndSecurity": "Change password, account security",
+  "helpAndSupport": "Help & Support",
+  "faqAndContact": "FAQ, contact",
+  "aboutApp": "About App",
+  "version": "Version 1.0.0",
+  "memberSince": "Member since {date}",
+  "@memberSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "wordsLearned": "Words Learned",
+  "streakDays": "Streak Days",
+  "points": "Points",
+  "cannotLoadUser": "Cannot load user information",
+  "cannotOpenLink": "Cannot open link",
+  "myLists": "My Lists",
+  "dailyWords": "Daily Words",
+  "learningCategories": "Learning Categories",
+  "welcomeToLanGeek": "Welcome to LanGeek!",
+  "startYourLearningJourney": "Start your learning journey",
+  "myList": "My List",
+  "@myList": {
+    "description": "My vocabulary list title"
+  },
+  "savedWords": "{count} words",
+  "@savedWords": {
+    "description": "Number of saved words",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyVocabulary": "Daily Vocabulary",
+  "@dailyVocabulary": {
+    "description": "Daily vocabulary title"
+  },
+  "newWords": "{count} new words",
+  "@newWords": {
+    "description": "Number of new words",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "recommended": "Recommended",
+  "@recommended": {
+    "description": "Recommended badge text"
+  },
+  "startLearnChinese": "Start learning Chinese\nright now",
+  "@startLearnChinese": {
+    "description": "Banner title to start learning Chinese"
+  },
+  "start": "Start",
+  "@start": {
+    "description": "Start button text"
+  },
+  "basedOnLevel": "Based On Level",
+  "@basedOnLevel": {
+    "description": "Category: Based on HSK level"
+  },
+  "levelTest": "Level Test",
+  "@levelTest": {
+    "description": "Category: Level assessment test"
+  },
+  "mostPopular": "Most Popular",
+  "@mostPopular": {
+    "description": "Category: Most popular vocabulary"
+  },
+  "topicBased": "Topic Based",
+  "@topicBased": {
+    "description": "Category: Topic based vocabulary"
+  },
+  "textbooks": "Textbooks",
+  "@textbooks": {
+    "description": "Category: Textbook vocabulary"
+  },
+  "categorizedList": "Categorized List",
+  "@categorizedList": {
+    "description": "Category: Categorized vocabulary list"
+  },
+  "lessons": "{count} Lessons",
+  "@lessons": {
+    "description": "Number of lessons in category",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changeLanguage": "Change Language",
+  "@changeLanguage": {
+    "description": "Change language title"
+  },
+  "languageChanged": "Language changed successfully",
+  "@languageChanged": {
+    "description": "Language changed success message"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language name"
+  },
+  "listOfRadicals": "List of Radicals",
+  "@listOfRadicals": {
+    "description": "Title for the list of Chinese radicals"
+  },
+  "sortBy": "Sort by",
+  "@sortBy": {
+    "description": "Sort sheet title"
+  },
+  "allCharacters": "All",
+  "@allCharacters": {
+    "description": "Filter option: All characters"
+  },
+  "learned": "Learned",
+  "@learned": {
+    "description": "Filter option: Learned characters"
+  },
+  "notLearned": "Not Learned",
+  "@notLearned": {
+    "description": "Filter option: Not learned characters"
+  },
+  "favorite": "Favorite",
+  "@favorite": {
+    "description": "Filter option: Favorite characters"
+  },
+  "defaultOrder": "Default order",
+  "@defaultOrder": {
+    "description": "Sort option: Default order"
+  },
+  "strokeCount": "Stroke count",
+  "@strokeCount": {
+    "description": "Sort option: By stroke count"
+  },
+  "alphabetical": "Alphabetical",
+  "@alphabetical": {
+    "description": "Sort option: Alphabetical order"
+  },
+  "searchCharacterPlaceholder": "Search character, pinyin, meaning...",
+  "@searchCharacterPlaceholder": {
+    "description": "Search bar placeholder for character list"
+  },
+  "selectHskLevel": "Select HSK level",
+  "@selectHskLevel": {
+    "description": "Level selector subtitle"
+  },
+  "hskLevel1": "HSK 1",
+  "@hskLevel1": {
+    "description": "HSK level 1 label"
+  },
+  "hskLevel2": "HSK 2",
+  "@hskLevel2": {
+    "description": "HSK level 2 label"
+  },
+  "hskLevel3": "HSK 3",
+  "@hskLevel3": {
+    "description": "HSK level 3 label"
+  },
+  "hskLevel4": "HSK 4",
+  "@hskLevel4": {
+    "description": "HSK level 4 label"
+  },
+  "hskLevel5": "HSK 5",
+  "@hskLevel5": {
+    "description": "HSK level 5 label"
+  },
+  "hskLevel6": "HSK 6",
+  "@hskLevel6": {
+    "description": "HSK level 6 label"
+  },
+  "levelDescription1": "Basic - 150 words",
+  "@levelDescription1": {
+    "description": "HSK 1 level description"
+  },
+  "levelDescription2": "Elementary - 300 words",
+  "@levelDescription2": {
+    "description": "HSK 2 level description"
+  },
+  "levelDescription3": "Lower Intermediate - 600 words",
+  "@levelDescription3": {
+    "description": "HSK 3 level description"
+  },
+  "levelDescription4": "Intermediate - 1200 words",
+  "@levelDescription4": {
+    "description": "HSK 4 level description"
+  },
+  "levelDescription5": "Upper Intermediate - 2500 words",
+  "@levelDescription5": {
+    "description": "HSK 5 level description"
+  },
+  "levelDescription6": "Advanced - 5000+ words",
+  "@levelDescription6": {
+    "description": "HSK 6 level description"
+  },
+  "noCharactersFound": "No characters found",
+  "@noCharactersFound": {
+    "description": "Empty state message when no characters match search"
+  },
+  "errorLoadingCharacters": "Error loading characters",
+  "@errorLoadingCharacters": {
+    "description": "Error message when failing to load characters"
+  },
+  "strokesCount": "{count} strokes",
+  "@strokesCount": {
+    "description": "Number of strokes in character",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "changeLanguagePrompt": "Change language to {language}?",
+  "@changeLanguagePrompt": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "appName": "NihaoBuddy",
+  "@appName": {
+    "description": "Application name"
+  },
+  "greetingUser": "Hi, {userName}! Let's learn!",
+  "@greetingUser": {
+    "description": "Greeting message for user",
+    "placeholders": {
+      "userName": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyLesson": "Daily Lesson",
+  "@dailyLesson": {
+    "description": "Daily lesson card title"
+  },
+  "unlockLesson": "Unlock \"{lessonName}\"",
+  "@unlockLesson": {
+    "description": "Unlock lesson text",
+    "placeholders": {
+      "lessonName": {
+        "type": "String"
+      }
+    }
+  },
+  "unit1Greeting": "Unit 1: Greetings!",
+  "@unit1Greeting": {
+    "description": "First unit name"
+  },
+  "startLesson": "Start Lesson",
+  "@startLesson": {
+    "description": "Start lesson button"
+  },
+  "practiceZone": "Practice Zone",
+  "@practiceZone": {
+    "description": "Practice zone section title"
+  },
+  "characters": "Characters",
+  "@characters": {
+    "description": "Characters practice option"
+  },
+  "quiz": "Quiz",
+  "@quiz": {
+    "description": "Quiz practice option"
+  },
+  "exam": "Exam",
+  "@exam": {
+    "description": "Exam practice option"
+  },
+  "viewAll": "View all",
+  "@viewAll": {
+    "description": "View all button"
+  },
+  "mockExam": "Mock Exam",
+  "@mockExam": {
+    "description": "Mock exam title"
+  },
+  "practiceExamEnvironment": "Practice exam environment",
+  "@practiceExamEnvironment": {
+    "description": "Mock exam subtitle"
+  },
+  "realMockExam": "Real Mock Exam",
+  "@realMockExam": {
+    "description": "Real mock exam title"
+  },
+  "simulatedRealExamEnvironment": "Simulated real exam environ...",
+  "@simulatedRealExamEnvironment": {
+    "description": "Real mock exam subtitle"
+  },
+  "newChineseExams": "New Chinese Exams",
+  "@newChineseExams": {
+    "description": "New Chinese exams title"
+  },
+  "latestExamFormat": "Latest exam format with co...",
+  "@latestExamFormat": {
+    "description": "New Chinese exams subtitle"
+  },
+  "progressOverview": "Progress Overview",
+  "@progressOverview": {
+    "description": "Progress overview section title"
+  },
+  "skillsFluent": "Skills: {percent}% Fluent",
+  "@skillsFluent": {
+    "description": "Skills fluency percentage",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "streakDaysCount": "Streak: {days} Days",
+  "@streakDaysCount": {
+    "description": "Streak days count",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "friendsActivity": "Friends' Activity",
+  "@friendsActivity": {
+    "description": "Friends activity section title"
+  },
+  "friendCompletedLesson": "{friendName} completed '{lessonName}'!",
+  "@friendCompletedLesson": {
+    "description": "Friend completed lesson message",
+    "placeholders": {
+      "friendName": {
+        "type": "String"
+      },
+      "lessonName": {
+        "type": "String"
+      }
+    }
+  },
+  "grammar": "Grammar",
+  "@grammar": {
+    "description": "Grammar category"
+  },
+  "grammarSubtitle": "Ngữ Pháp",
+  "@grammarSubtitle": {
+    "description": "Grammar subtitle in Vietnamese"
+  },
+  "vocabularySubtitle": "Từ Vựng",
+  "@vocabularySubtitle": {
+    "description": "Vocabulary subtitle in Vietnamese"
+  },
+  "pronunciationSubtitle": "Phát âm",
+  "@pronunciationSubtitle": {
+    "description": "Pronunciation subtitle in Vietnamese"
+  },
+  "expressions": "Expressions",
+  "@expressions": {
+    "description": "Expressions category"
+  },
+  "expressionsSubtitle": "Cụm từ",
+  "@expressionsSubtitle": {
+    "description": "Expressions subtitle in Vietnamese"
+  },
+  "readingSubtitle": "Đọc",
+  "@readingSubtitle": {
+    "description": "Reading subtitle in Vietnamese"
+  },
+  "startQuiz": "Start Quiz",
+  "@startQuiz": {
+    "description": "Start quiz button"
+  },
+  "questions": "Questions",
+  "@questions": {
+    "description": "Questions label"
+  },
+  "minutes": "{count} mins",
+  "@minutes": {
+    "description": "Minutes label",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "question": "Question",
+  "@question": {
+    "description": "Question label"
+  },
+  "ofPreposition": "of",
+  "@ofPreposition": {
+    "description": "Of preposition"
+  },
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip button"
+  },
+  "continueText": "Continue",
+  "@continueText": {
+    "description": "Continue button"
+  },
+  "exit": "Exit",
+  "@exit": {
+    "description": "Exit button"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  "exitConfirmation": "Are you sure you want to exit the quiz? Your progress will be lost.",
+  "@exitConfirmation": {
+    "description": "Exit confirmation message"
+  },
+  "yourScore": "Your Score",
+  "@yourScore": {
+    "description": "Your score label"
+  },
+  "correct": "Correct",
+  "@correct": {
+    "description": "Correct answers label"
+  },
+  "incorrect": "Incorrect",
+  "@incorrect": {
+    "description": "Incorrect answers label"
+  },
+  "skipped": "Skipped",
+  "@skipped": {
+    "description": "Skipped questions label"
+  },
+  "total": "Total",
+  "@total": {
+    "description": "Total questions label"
+  },
+  "backToHome": "Back to Home",
+  "@backToHome": {
+    "description": "Back to home button"
+  },
+  "reviewAnswers": "Review Answers",
+  "@reviewAnswers": {
+    "description": "Review answers button"
+  },
+  "quizHub": "Quiz Hub",
+  "@quizHub": {
+    "description": "Quiz hub page title"
+  },
+  "challengeYourself": "Challenge Yourself!",
+  "@challengeYourself": {
+    "description": "Challenge header"
+  },
+  "testYourKnowledge": "Test your knowledge with various quiz types",
+  "@testYourKnowledge": {
+    "description": "Test knowledge subtitle"
+  },
+  "yourProgress": "Your Progress",
+  "@yourProgress": {
+    "description": "Progress section title"
+  },
+  "radicalQuiz": "Radical Quiz",
+  "@radicalQuiz": {
+    "description": "Radical quiz title"
+  },
+  "radicalQuizDesc": "Test Chinese radicals",
+  "@radicalQuizDesc": {
+    "description": "Radical quiz description"
+  },
+  "hskExams": "HSK Exams",
+  "@hskExams": {
+    "description": "HSK exams title"
+  },
+  "hskExamsDesc": "Practice HSK by level",
+  "@hskExamsDesc": {
+    "description": "HSK exams description"
+  },
+  "readingTests": "Reading Tests",
+  "@readingTests": {
+    "description": "Reading tests title"
+  },
+  "readingTestsDesc": "Practice Chinese reading comprehension",
+  "@readingTestsDesc": {
+    "description": "Reading tests description"
+  },
+  "listeningTests": "Listening Tests",
+  "@listeningTests": {
+    "description": "Listening tests title"
+  },
+  "listeningTestsDesc": "Practice Chinese listening",
+  "@listeningTestsDesc": {
+    "description": "Listening tests description"
+  },
+  "mockExams": "Mock Exams",
+  "@mockExams": {
+    "description": "Mock exams title"
+  },
+  "mockExamsDesc": "HSK practice tests",
+  "@mockExamsDesc": {
+    "description": "Mock exams description"
+  },
+  "realMockExams": "Real Mock Exams",
+  "@realMockExams": {
+    "description": "Real mock exams title"
+  },
+  "realMockExamsDesc": "Actual HSK tests",
+  "@realMockExamsDesc": {
+    "description": "Real mock exams description"
+  },
+  "exams": "Exams",
+  "@exams": {
+    "description": "Exams section title"
+  },
+  "vocabularyQuiz": "Vocabulary Quiz",
+  "@vocabularyQuiz": {
+    "description": "Vocabulary quiz title"
+  },
+  "vocabularyQuizDesc": "Test your vocabulary",
+  "@vocabularyQuizDesc": {
+    "description": "Vocabulary quiz description"
+  },
+  "grammarQuiz": "Grammar Quiz",
+  "@grammarQuiz": {
+    "description": "Grammar quiz title"
+  },
+  "grammarQuizDesc": "Test grammar rules",
+  "@grammarQuizDesc": {
+    "description": "Grammar quiz description"
+  },
+  "listeningQuiz": "Listening Quiz",
+  "@listeningQuiz": {
+    "description": "Listening quiz title"
+  },
+  "listeningQuizDesc": "Test listening skills",
+  "@listeningQuizDesc": {
+    "description": "Listening quiz description"
+  },
+  "comingSoon": "Coming Soon",
+  "@comingSoon": {
+    "description": "Coming soon label"
+  },
+  "comingSoonMessage": "This feature is coming soon",
+  "@comingSoonMessage": {
+    "description": "Coming soon message"
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button"
+  },
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed label"
+  },
+  "bestScore": "Best Score",
+  "@bestScore": {
+    "description": "Best score label"
+  },
+  "totalTime": "Total Time",
+  "@totalTime": {
+    "description": "Total time label"
+  },
+  "vocabularyLearning": "Vocabulary Learning",
+  "@vocabularyLearning": {
+    "description": "Vocabulary learning page title"
+  },
+  "searchResults": "search results",
+  "@searchResults": {
+    "description": "Search results indicator"
+  },
+  "noVocabularyFound": "No vocabulary found",
+  "@noVocabularyFound": {
+    "description": "No vocabulary found message"
+  },
+  "tryDifferentSearch": "Try a different search term or level",
+  "@tryDifferentSearch": {
+    "description": "Try different search suggestion"
+  },
+  "tapToChangeLevel": "Tap to change level",
+  "@tapToChangeLevel": {
+    "description": "Tap to change level hint"
+  },
+  "level": "Level",
+  "@level": {
+    "description": "Level label"
+  },
+  "topics": "Topics",
+  "@topics": {
+    "description": "Topics label"
+  },
+  "searchTopics": "Search topics...",
+  "@searchTopics": {
+    "description": "Search topics placeholder"
+  },
+  "noTopicsFound": "No topics found",
+  "@noTopicsFound": {
+    "description": "No topics found message"
+  },
+  "clearSearch": "Clear search",
+  "@clearSearch": {
+    "description": "Clear search button"
+  },
+  "vocabularyLevelPageTitle": "Based On Level",
+  "@vocabularyLevelPageTitle": {
+    "description": "Vocabulary level page title"
+  },
+  "noLevelsFound": "No levels found",
+  "@noLevelsFound": {
+    "description": "No levels found message"
+  },
+  "hsk1Description": "Basic - 150 essential words",
+  "@hsk1Description": {
+    "description": "HSK 1 description"
+  },
+  "hsk2Description": "Elementary - 300 everyday communication words",
+  "@hsk2Description": {
+    "description": "HSK 2 description"
+  },
+  "hsk3Description": "Lower Intermediate - 600 common words",
+  "@hsk3Description": {
+    "description": "HSK 3 description"
+  },
+  "hsk4Description": "Intermediate - 1200 advanced words",
+  "@hsk4Description": {
+    "description": "HSK 4 description"
+  },
+  "hsk5Description": "Upper Intermediate - 2500 specialized words",
+  "@hsk5Description": {
+    "description": "HSK 5 description"
+  },
+  "hsk6Description": "Advanced - 5000+ complex words",
+  "@hsk6Description": {
+    "description": "HSK 6 description"
+  },
+  "topicVocabulary": "Topic {topicId} Vocabulary",
+  "@topicVocabulary": {
+    "description": "Topic vocabulary subtitle",
+    "placeholders": {
+      "topicId": {
+        "type": "int"
+      }
+    }
+  },
+  "hskVocabulary": "HSK {level} Vocabulary",
+  "@hskVocabulary": {
+    "description": "HSK level vocabulary subtitle",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "review": "Review",
+  "@review": {
+    "description": "Review mode button"
+  },
+  "flashcard": "Flashcard",
+  "@flashcard": {
+    "description": "Flashcard mode button"
+  },
+  "spelling": "Spelling",
+  "@spelling": {
+    "description": "Spelling mode button"
+  },
+  "questionMode": "Question",
+  "@questionMode": {
+    "description": "Question mode button"
+  },
+  "partOfSpeech": "Part of Speech",
+  "@partOfSpeech": {
+    "description": "Part of speech label"
+  },
+  "traditional": "Traditional",
+  "@traditional": {
+    "description": "Traditional Chinese label"
+  },
+  "strokeCountLabel": "Strokes",
+  "@strokeCountLabel": {
+    "description": "Stroke count label"
+  },
+  "example": "Example",
+  "@example": {
+    "description": "Example sentence label"
+  },
+  "noVocabularyForTopic": "No vocabulary for topic {topicName}",
+  "@noVocabularyForTopic": {
+    "description": "No vocabulary message",
+    "placeholders": {
+      "topicName": {
+        "type": "String"
+      }
+    }
+  },
+  "definition": "Definition",
+  "@definition": {
+    "description": "Definition label"
+  },
+  "chooseFlashcardMode": "Choose Flashcard Mode",
+  "@chooseFlashcardMode": {
+    "description": "Flashcard mode selection dialog title"
+  },
+  "wordFirstMode": "Word-First Mode",
+  "@wordFirstMode": {
+    "description": "Word-first flashcard mode title"
+  },
+  "displayEnglishFirst": "Display English word first",
+  "@displayEnglishFirst": {
+    "description": "Word-first mode description"
+  },
+  "meaningFirstMode": "Meaning-First Mode",
+  "@meaningFirstMode": {
+    "description": "Meaning-first flashcard mode title"
+  },
+  "displayVietnameseFirst": "Display Vietnamese meaning first",
+  "@displayVietnameseFirst": {
+    "description": "Meaning-first mode description"
+  },
+  "exitLesson": "Exit Lesson?",
+  "@exitLesson": {
+    "description": "Exit lesson confirmation dialog title"
+  },
+  "exitLessonMessage": "Your learning progress will not be saved. Are you sure you want to exit?",
+  "@exitLessonMessage": {
+    "description": "Exit lesson confirmation message"
+  },
+  "accuracy": "Accuracy",
+  "@accuracy": {
+    "description": "Accuracy label in completion screen"
+  },
+  "wrong": "Wrong",
+  "@wrong": {
+    "description": "Wrong answers label"
+  },
+  "learnAgain": "Learn Again",
+  "@learnAgain": {
+    "description": "Learn again button text"
+  },
+  "tapToViewDefinition": "Tap to view definition",
+  "@tapToViewDefinition": {
+    "description": "Button text to flip flashcard and view definition"
+  },
+  "aiTutor": "AI Tutor",
+  "@aiTutor": {
+    "description": "AI Tutor page title"
+  },
+  "chatHistory": "Chat History",
+  "@chatHistory": {
+    "description": "Chat history page title"
+  },
+  "clearConversation": "Clear Conversation",
+  "@clearConversation": {
+    "description": "Clear conversation button"
+  },
+  "clearConversationConfirm": "Are you sure you want to clear this conversation?",
+  "@clearConversationConfirm": {
+    "description": "Clear conversation confirmation message"
+  },
+  "clear": "Clear",
+  "@clear": {
+    "description": "Clear button"
+  },
+  "typeMessage": "Type your message...",
+  "@typeMessage": {
+    "description": "Message input placeholder"
+  },
+  "welcomeToAiTutor": "Welcome to AI Tutor",
+  "@welcomeToAiTutor": {
+    "description": "Welcome message for AI tutor"
+  },
+  "aiTutorDescription": "Ask me anything about Chinese language!\nI can help you with vocabulary, grammar, and more.",
+  "@aiTutorDescription": {
+    "description": "AI tutor welcome description"
+  },
+  "noHistory": "No chat history yet",
+  "@noHistory": {
+    "description": "Empty history message"
+  },
+  "startChatting": "Start chatting with the AI tutor to see your history here",
+  "@startChatting": {
+    "description": "Start chatting suggestion"
+  },
+  "deleteChat": "Delete Chat",
+  "@deleteChat": {
+    "description": "Delete chat dialog title"
+  },
+  "deleteChatConfirm": "Are you sure you want to delete this chat?",
+  "@deleteChatConfirm": {
+    "description": "Delete chat confirmation message"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button"
+  },
+  "clearAllHistory": "Clear All History",
+  "@clearAllHistory": {
+    "description": "Clear all history dialog title"
+  },
+  "clearAllHistoryConfirm": "Are you sure you want to clear all chat history? This action cannot be undone.",
+  "@clearAllHistoryConfirm": {
+    "description": "Clear all history confirmation message"
+  },
+  "clearAll": "Clear All",
+  "@clearAll": {
+    "description": "Clear all button"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading text"
+  },
+  "multipleChoice": "Multiple Choice",
+  "@multipleChoice": {
+    "description": "Multiple choice quiz type"
+  },
+  "options": "options",
+  "@options": {
+    "description": "Options label"
+  },
+  "selectCorrectMeaning": "Select the correct meaning",
+  "@selectCorrectMeaning": {
+    "description": "Instruction to select correct meaning"
+  },
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button"
+  },
+  "seeResults": "See Results",
+  "@seeResults": {
+    "description": "See results button"
+  },
+  "nextQuestion": "Next Question",
+  "@nextQuestion": {
+    "description": "Next question button"
+  },
+  "exitQuizConfirmation": "Are you sure you want to exit? Your progress will be lost.",
+  "@exitQuizConfirmation": {
+    "description": "Exit quiz confirmation message"
+  },
+  "time": "Time",
+  "@time": {
+    "description": "Time label"
+  },
+  "done": "Done",
+  "@done": {
+    "description": "Done button"
+  },
+  "learnedWords": "Learned Words",
+  "@learnedWords": {
+    "description": "Learned words label"
+  },
+  "notLearnedYet": "Not Learned Yet",
+  "@notLearnedYet": {
+    "description": "Not learned yet label"
+  },
+  "progressSaved": "Progress Saved",
+  "@progressSaved": {
+    "description": "Progress saved notification"
+  },
+  "mondayShort": "Mon",
+  "@mondayShort": {
+    "description": "Monday short form"
+  },
+  "tuesdayShort": "Tue",
+  "@tuesdayShort": {
+    "description": "Tuesday short form"
+  },
+  "wednesdayShort": "Wed",
+  "@wednesdayShort": {
+    "description": "Wednesday short form"
+  },
+  "thursdayShort": "Thu",
+  "@thursdayShort": {
+    "description": "Thursday short form"
+  },
+  "fridayShort": "Fri",
+  "@fridayShort": {
+    "description": "Friday short form"
+  },
+  "saturdayShort": "Sat",
+  "@saturdayShort": {
+    "description": "Saturday short form"
+  },
+  "sundayShort": "Sun",
+  "@sundayShort": {
+    "description": "Sunday short form"
+  },
+  "oneStepADay": "One step a day",
+  "@oneStepADay": {
+    "description": "Streak card title"
+  },
+  "onlineMinutes": "Online {minutes} minutes",
+  "@onlineMinutes": {
+    "description": "Online time in minutes",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "examDetails": "Exam Details",
+  "examInformation": "Exam Information",
+  "completeExamDetails": "Complete all sections to finish the exam",
+  "totalQuestionsLabel": "Total Questions",
+  "durationLabel": "Duration",
+  "minutesValue": "{count} minutes",
+  "examSections": "Exam Sections",
+  "questionsAndMinutes": "{questions} questions • {minutes} min",
+  "startExam": "Start Exam",
+  "listeningSectionTitle": "Listening Section",
+  "listeningSectionInstructions": "Listen carefully and answer the questions",
+  "readingSectionTitle": "Reading Section",
+  "readingSectionInstructions": "Read carefully and answer the questions",
+  "exitExam": "Exit Exam",
+  "exitExamMessage": "Are you sure you want to exit? Your progress will be lost.",
+  "timesUp": "Time's Up!",
+  "submitExam": "Submit Exam",
+  "timeExpiredMessage": "Time has expired. Your exam will be submitted automatically.",
+  "answeredQuestionsCount": "You have answered {count} out of {total} questions",
+  "unansweredQuestionsWarning": "You have {count} unanswered questions. Do you want to continue?",
+  "confirmSubmitExam": "Are you sure you want to submit?",
+  "continueExamButton": "Continue",
+  "viewResults": "View Results",
+  "submit": "Submit",
+  "errorLoadingExam": "Error loading exam",
+  "goBack": "Go Back",
+  "congratulations": "Congratulations!",
+  "goodEffort": "Good Effort!",
+  "youPassedExam": "You passed the exam!",
+  "keepPracticing": "Keep practicing to improve",
+  "score": "Score",
+  "totalTimeLabel": "Total Time",
+  "swipeToContinue": "Swipe to continue",
+  "totalQuestions": "{count} Questions",
+  "duration": "{minutes} min",
+  "sectionsCount": "{count} Sections",
+  "hskExam": "HSK Exam",
+  "mockExam": "Mock Exam",
+  "realMockExam": "Real Mock Exam",
+  "examSubtitle": "Select an exam to start",
+  "hskExamDescription": "Official HSK format exams",
+  "errorLoadingExams": "Error loading exams",
+  "hsk1RealMockExam": "HSK 1 Real Mock Exam",
+  "hsk1MockExams": "HSK 1 Mock Exams",
+  "noExamsAvailable": "No exams available",
+  "downloadingExamContent": "Downloading exam content...",
+  "error": "Error",
+  "progressLabel": "Progress",
+  "levelLabel": "Level",
+  "downloadAndStart": "Download and Start",
+  "continueExam": "Continue Exam",
+  "youAreAboutToStart": "You are about to start",
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile page title"
+  },
+  "account": "Account",
+  "@account": {
+    "description": "Account section title"
+  },
+  "achievements": "Achievements",
+  "@achievements": {
+    "description": "Achievements section title"
+  },
+  "statistical": "Statistical",
+  "learningProgress": "Learning Progress",
+  "@learningProgress": {
+    "description": "Learning progress section title"
+  },
+  "wordsLearned": "Words Learned",
+  "@wordsLearned": {
+    "description": "Words learned count"
+  },
+  "averageExamScore": "Average Exam Score",
+  "@averageExamScore": {
+    "description": "Average exam score label"
+  },
+  "exams": "exams",
+  "@exams": {
+    "description": "Exams label"
+  },
+  "@statistical": {
+    "description": "Statistical section title"
+  },
+  "memorize": "Memorize",
+  "@memorize": {
+    "description": "Memorize section title"
+  },
+  "supportUs": "Support us",
+  "@supportUs": {
+    "description": "Support us section title"
+  },
+  "other": "Other",
+  "@other": {
+    "description": "Other section title"
+  },
+  "shareApp": "Share the app with friends",
+  "@shareApp": {
+    "description": "Share app action"
+  },
+  "suggestions": "Suggestions for better application",
+  "@suggestions": {
+    "description": "Suggestions action"
+  },
+  "rateApp": "Rate our app 5 stars",
+  "@rateApp": {
+    "description": "Rate app action"
+  },
+  "webVersion": "Hanzii version web",
+  "@webVersion": {
+    "description": "Web version link"
+  },
+  "devicesManager": "Devices manager",
+  "@devicesManager": {
+    "description": "Devices manager link"
+  },
+  "signOut": "Sign out",
+  "@signOut": {
+    "description": "Sign out action"
+  },
+  "signOutConfirmation": "Are you sure you want to sign out?",
+  "@signOutConfirmation": {
+    "description": "Sign out confirmation message"
+  },
+  "noAchievements": "No achievements yet",
+  "@noAchievements": {
+    "description": "No achievements message"
+  },
+  "completedReview": "You have successfully completed the review!",
+  "@completedReview": {
+    "description": "Success message when review is completed"
+  },
+  "reviewMode": "Review",
+  "@reviewMode": {
+    "description": "Review mode label"
+  },
+  "flashcardPractice": "Flashcard Practice",
+  "@flashcardPractice": {
+    "description": "Flashcard practice mode label"
+  },
+  "spellingPractice": "Spelling Practice",
+  "@spellingPractice": {
+    "description": "Spelling practice mode label"
+  },
+  "quizMode": "Quiz",
+  "@quizMode": {
+    "description": "Quiz mode label"
+  },
+  "completedReviewMode": "Completed Review!",
+  "@completedReviewMode": {
+    "description": "Notification when review mode is completed"
+  },
+  "premiumUpgrade": "Premium",
+  "@premiumUpgrade": {
+    "description": "Premium upgrade label"
+  },
+  "premiumMessage": "To review lessons, upgrade your subscription...",
+  "@premiumMessage": {
+    "description": "Premium upgrade message"
+  },
+  "fillInBlankInstruction": "Fill in the blank with the correct word.",
+  "@fillInBlankInstruction": {
+    "description": "Instruction for fill in blank questions"
+  },
+  "next": "Next →",
+  "@next": {
+    "description": "Next button text"
+  },
+  "spellingTitle": "Spelling",
+  "@spellingTitle": {
+    "description": "Spelling exercise title"
+  },
+  "enterWord": "Enter word...",
+  "@enterWord": {
+    "description": "Placeholder for word input"
+  },
+  "showHint": "Show hint",
+  "@showHint": {
+    "description": "Show hint button text"
+  },
+  "hideHint": "Hide hint",
+  "@hideHint": {
+    "description": "Hide hint button text"
+  },
+  "hint": "Hint",
+  "@hint": {
+    "description": "Hint button text"
+  },
+  "check": "Check",
+  "@check": {
+    "description": "Check answer button text"
+  },
+  "checking": "Checking...",
+  "@checking": {
+    "description": "Checking answer status"
+  },
+  "viewResult": "View result",
+  "@viewResult": {
+    "description": "View result button text"
+  },
+  "reviewResult": "Review result",
+  "@reviewResult": {
+    "description": "Review result page title"
+  },
+  "correctLabel": "Correct",
+  "@correctLabel": {
+    "description": "Label for correct answer"
+  },
+  "wrongLabel": "Wrong",
+  "@wrongLabel": {
+    "description": "Label for wrong answer"
+  },
+  "yourAnswer": "Your answer: ",
+  "@yourAnswer": {
+    "description": "Label for user's answer"
+  },
+  "correctAnswer": "Correct answer: ",
+  "@correctAnswer": {
+    "description": "Label for correct answer"
+  },
+  "youEntered": "You entered: ",
+  "@youEntered": {
+    "description": "Label for spelling input"
+  },
+  "empty": "(empty)",
+  "@empty": {
+    "description": "Empty input indicator"
+  },
+  "fillInBlankType": "Fill in the blank",
+  "@fillInBlankType": {
+    "description": "Fill in blank question type"
+  },
+  "intermediate": "Intermediate",
+  "@intermediate": {
+    "description": "Intermediate level label"
+  },
+  "quizResult": "Quiz result",
+  "@quizResult": {
+    "description": "Quiz result page title"
+  },
+  "youSelected": "You selected: ",
+  "@youSelected": {
+    "description": "Label for selected answer in quiz"
+  },
+  "studyMethods": "Study Methods",
+  "@studyMethods": {
+    "description": "Study methods page title"
+  },
+  "listeningExam": "Listening",
+  "@listeningExam": {
+    "description": "Listening exam type"
+  },
+  "readingExam": "Reading",
+  "@readingExam": {
+    "description": "Reading exam type"
+  },
+  "vocabTraining": "Vocab training",
+  "@vocabTraining": {
+    "description": "Vocabulary training exam type"
+  },
+  "realMockExamType": "Real Mock exam",
+  "@realMockExamType": {
+    "description": "Real mock exam type"
+  },
+  "mockExamsType": "Mock Exams",
+  "@mockExamsType": {
+    "description": "Mock exams type"
+  },
+  "incorrectAnswers": "Incorrect answers",
+  "@incorrectAnswers": {
+    "description": "Incorrect answers review type"
+  },
+  "onlineLessons": "Online Lessons",
+  "@onlineLessons": {
+    "description": "Online lessons type"
+  },
+  "comingSoonFeature": "{feature} feature is under development and will be available soon!",
+  "@comingSoonFeature": {
+    "placeholders": {
+      "feature": {
+        "type": "String"
+      }
+    },
+    "description": "Coming soon feature message"
+  },
+  "setsCount": "{count} Sets",
+  "@setsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    },
+    "description": "Number of exam sets"
+  },
+  "availableLists": "Available Lists",
+  "@availableLists": {
+    "description": "Available vocabulary lists label"
+  },
+  "searchVocabularyPlaceholder": "Search vocabulary...",
+  "@searchVocabularyPlaceholder": {
+    "description": "Search vocabulary input placeholder"
+  },
+  "masterYourWords": "Master your HSK & TOCFL words",
+  "@masterYourWords": {
+    "description": "Vocabulary page subtitle"
+  },
+  "filterBy": "Filter by",
+  "@filterBy": {
+    "description": "Filter by label"
+  },
+  "allLevels": "All Levels",
+  "@allLevels": {
+    "description": "All levels filter option"
+  },
+  "hskLevelsOnly": "HSK Levels Only",
+  "@hskLevelsOnly": {
+    "description": "HSK levels only filter option"
+  },
+  "tocflLevelsOnly": "TOCFL Levels Only",
+  "@tocflLevelsOnly": {
+    "description": "TOCFL levels only filter option"
+  },
+  "exitQuiz": "Exit Quiz?",
+  "@exitQuiz": {
+    "description": "Exit quiz dialog title"
+  },
+  "progressWillBeLost": "Your progress will be lost.",
+  "@progressWillBeLost": {
+    "description": "Progress will be lost warning"
+  },
+  "searchPlaceholder": "Search",
+  "@searchPlaceholder": {
+    "description": "General search placeholder"
+  },
+  "recentSearches": "Recent searches",
+  "@recentSearches": {
+    "description": "Recent searches section title"
+  },
+  "clearButton": "Clear",
+  "@clearButton": {
+    "description": "Clear button text"
+  },
+  "noResultsFound": "No results found",
+  "@noResultsFound": {
+    "description": "No search results message"
+  },
+  "tryDifferentKeywords": "Try different keywords",
+  "@tryDifferentKeywords": {
+    "description": "Try different keywords suggestion"
+  },
+  "searchAcrossVocabulary": "Search across all vocabulary",
+  "@searchAcrossVocabulary": {
+    "description": "Search across vocabulary placeholder"
+  },
+  "hskTocflAndMore": "HSK, TOCFL, and more",
+  "@hskTocflAndMore": {
+    "description": "HSK, TOCFL description"
+  },
+  "newBadge": "New",
+  "@newBadge": {
+    "description": "New badge label"
+  },
+  "chooseWhatYouHear": "Choose what you hear",
+  "@chooseWhatYouHear": {
+    "description": "Choose what you hear quiz instruction"
+  },
+  "whichWordMeans": "Which word means:",
+  "@whichWordMeans": {
+    "description": "Which word means quiz instruction"
+  },
+  "continueQuiz": "Continue",
+  "@continueQuiz": {
+    "description": "Continue quiz button"
+  },
+  "tryAgainButton": "Try Again",
+  "@tryAgainButton": {
+    "description": "Try again button"
+  },
+  "selectHSKLevel": "Select HSK Level",
+  "@selectHSKLevel": {
+    "description": "Select HSK level modal title"
+  },
+  "selectTOCFLLevel": "Select TOCFL Level",
+  "@selectTOCFLLevel": {
+    "description": "Select TOCFL level modal title"
+  },
+  "allTOCFLLevels": "All TOCFL Levels",
+  "@allTOCFLLevels": {
+    "description": "All TOCFL levels option"
+  },
+  "words": "words",
+  "@words": {
+    "description": "Words count label"
+  },
+  "autoPlay": "Auto Play",
+  "@autoPlay": {
+    "description": "Auto play button"
+  },
+  "stop": "Stop",
+  "@stop": {
+    "description": "Stop button"
+  },
+  "reviewQuiz": "Review Quiz",
+  "@reviewQuiz": {
+    "description": "Review quiz button"
+  },
+  "unitReviewQuiz": "Unit Review Quiz",
+  "@unitReviewQuiz": {
+    "description": "Unit review quiz title"
+  },
+  "quizCompleted": "Quiz Completed!",
+  "@quizCompleted": {
+    "description": "Quiz completed title"
+  },
+  "hskLevelLabel": "HSK Level {level}",
+  "@hskLevelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    },
+    "description": "HSK level label"
+  },
+  "unitLabel": "Unit {number}",
+  "@unitLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    },
+    "description": "Unit number label"
+  },
+  "pleaseLoginToAccessSavedWords": "Please login to access your saved words",
+  "@pleaseLoginToAccessSavedWords": {
+    "description": "Please login message for saved words"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button"
+  },
+  "searchSavedWords": "Search saved words...",
+  "@searchSavedWords": {
+    "description": "Search saved words placeholder"
+  },
+  "noWordsFound": "No words found",
+  "@noWordsFound": {
+    "description": "No words found message"
+  },
+  "noSavedWordsYet": "No saved words yet",
+  "@noSavedWordsYet": {
+    "description": "No saved words yet message"
+  },
+  "tryDifferentSearchTerm": "Try a different search term",
+  "@tryDifferentSearchTerm": {
+    "description": "Try different search term suggestion"
+  },
+  "startSavingWords": "Start saving words while learning",
+  "@startSavingWords": {
+    "description": "Start saving words suggestion"
+  },
+  "authenticationRequired": "Authentication Required",
+  "@authenticationRequired": {
+    "description": "Authentication required title"
+  },
+  "oopsSomethingWentWrong": "Oops! Something went wrong",
+  "@oopsSomethingWentWrong": {
+    "description": "Error message title"
+  },
+  "needLoginToAccessSavedWords": "You need to login to access saved words",
+  "@needLoginToAccessSavedWords": {
+    "description": "Need login message for saved words"
+  },
+  "goToLogin": "Go to Login",
+  "@goToLogin": {
+    "description": "Go to login button"
+  },
+  "statistics": "Statistics",
+  "@statistics": {
+    "description": "Statistics label"
+  },
+  "savedWordsStatistics": "Saved Words Statistics",
+  "@savedWordsStatistics": {
+    "description": "Saved words statistics title"
+  },
+  "totalSaved": "Total Saved",
+  "@totalSaved": {
+    "description": "Total saved label"
+  },
+  "needReview": "Need Review",
+  "@needReview": {
+    "description": "Need review label"
+  },
+  "reviewedToday": "Reviewed Today",
+  "@reviewedToday": {
+    "description": "Reviewed today label"
+  },
+  "allWords": "All Words",
+  "@allWords": {
+    "description": "All words filter label"
+  },
+  "recent": "Recent",
+  "@recent": {
+    "description": "Recent filter label"
+  },
+  "history": "History",
+  "@history": {
+    "description": "History page title"
+  },
+  "noHistoryYet": "No history yet",
+  "@noHistoryYet": {
+    "description": "No history yet message"
+  },
+  "viewedWordsWillAppearHere": "Your viewed and searched words\nwill appear here",
+  "@viewedWordsWillAppearHere": {
+    "description": "Viewed words will appear message"
+  },
+  "errorLoadingHistory": "Error loading history",
+  "@errorLoadingHistory": {
+    "description": "Error loading history message"
+  },
+  "clearHistory": "Clear History",
+  "@clearHistory": {
+    "description": "Clear history button"
+  },
+  "clearHistoryConfirmation": "Are you sure you want to clear all history?",
+  "@clearHistoryConfirmation": {
+    "description": "Clear history confirmation message"
+  },
+  "selectLevelToStart": "Select a level to start",
+  "@selectLevelToStart": {
+    "description": "Select level to start subtitle"
+  },
+  "yourQuizIsReady": "Your Quiz is Ready!",
+  "@yourQuizIsReady": {
+    "description": "Your quiz is ready message"
+  },
+  "strokes": "Strokes",
+  "@strokes": {
+    "description": "Strokes label"
+  },
+  "strokesProgress": "Strokes Progress",
+  "@strokesProgress": {
+    "description": "Strokes progress label"
+  },
+  "drawOnCanvasToPractice": "Draw on the canvas to practice writing",
+  "@drawOnCanvasToPractice": {
+    "description": "Draw on canvas instruction"
+  },
+  "scoreMyWriting": "Score My Writing",
+  "@scoreMyWriting": {
+    "description": "Score my writing button"
+  },
+  "analyzingYourHandwriting": "Analyzing your handwriting...",
+  "@analyzingYourHandwriting": {
+    "description": "Analyzing handwriting message"
+  },
+  "canvasNotReady": "Canvas not ready",
+  "@canvasNotReady": {
+    "description": "Canvas not ready error"
+  },
+  "scoringFailed": "Scoring Failed",
+  "@scoringFailed": {
+    "description": "Scoring failed title"
+  },
+  "dismiss": "Dismiss",
+  "@dismiss": {
+    "description": "Dismiss button"
+  },
+  "radical": "Radical",
+  "@radical": {
+    "description": "Radical label"
+  },
+  "totalStrokes": "Total strokes",
+  "@totalStrokes": {
+    "description": "Total strokes label"
+  },
+  "swipeLeftRightToNavigate": "Swipe left/right to navigate",
+  "@swipeLeftRightToNavigate": {
+    "description": "Swipe navigation hint"
+  },
+  "strokeOrder": "Stroke Order",
+  "@strokeOrder": {
+    "description": "Stroke order label"
+  },
+  "scoringExcellent": "Excellent",
+  "@scoringExcellent": {
+    "description": "Excellent score interpretation"
+  },
+  "scoringVeryGood": "Very Good",
+  "@scoringVeryGood": {
+    "description": "Very good score interpretation"
+  },
+  "scoringGood": "Good",
+  "@scoringGood": {
+    "description": "Good score interpretation"
+  },
+  "scoringFair": "Fair",
+  "@scoringFair": {
+    "description": "Fair score interpretation"
+  },
+  "scoringPoor": "Poor",
+  "@scoringPoor": {
+    "description": "Poor score interpretation"
+  },
+  "missingOneStroke": "Missing 1 stroke",
+  "@missingOneStroke": {
+    "description": "Missing one stroke penalty message"
+  },
+  "missingTwoStrokes": "Missing 2 strokes",
+  "@missingTwoStrokes": {
+    "description": "Missing two strokes penalty message"
+  },
+  "missingNStrokes": "Missing {count} strokes",
+  "@missingNStrokes": {
+    "description": "Missing N strokes penalty message",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "suggestedQuestions": "Suggested Questions",
+  "@suggestedQuestions": {
+    "description": "Suggested questions section title in chat"
+  },
+  "quickResponse": "Quick Response",
+  "@quickResponse": {
+    "description": "AI chat feature: Quick response"
+  },
+  "detailedGrammarExplanation": "Detailed Grammar Explanation",
+  "@detailedGrammarExplanation": {
+    "description": "AI chat feature: Detailed grammar explanation"
+  },
+  "pronunciationSupport": "Standard Pronunciation Support",
+  "@pronunciationSupport": {
+    "description": "AI chat feature: Pronunciation support"
+  },
+  "vocabularyHskLevels": "Vocabulary HSK Levels",
+  "@vocabularyHskLevels": {
+    "description": "Vocabulary HSK levels section title"
+  },
+  "levelsCount": "{count} levels",
+  "@levelsCount": {
+    "description": "Number of levels available",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "wordsCount": "{count} words",
+  "@wordsCount": {
+    "description": "Number of words in vocabulary list",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "byLevel": "By Level",
+  "@byLevel": {
+    "description": "Filter/category: By level"
+  },
+  "lessonsCount": "{count} lessons",
+  "@lessonsCount": {
+    "description": "Number of lessons",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "levelAssessmentTest": "Level Assessment Test",
+  "@levelAssessmentTest": {
+    "description": "Level assessment test title"
+  },
+  "tocfl": "TOCFL",
+  "@tocfl": {
+    "description": "TOCFL (Test of Chinese as a Foreign Language) label"
+  },
+  "suggestedQuestion": "Suggested questions",
+  "@suggestedQuestion": {
+    "description": "Suggested questions label in chat"
+  },
+  "loadingExamDetails": "Loading exam details...",
+  "@loadingExamDetails": {
+    "description": "Message displayed while exam details are loading"
+  },
+  "startTheTestAgain": "Start the test again",
+  "@startTheTestAgain": {
+    "description": "Button text to start the test again"
+  },
+  "preparingExam": "Preparing exam",
+  "@preparingExam": {
+    "description": "Message displayed while the exam is being prepared"
+  },
+  "canRetry": "Can retry",
+  "@canRetry": {
+    "description": "Indicates if the user can retry the exam"
+  },
+  "singleAttempt": "Single attempt",
+  "@singleAttempt": {
+    "description": "Indicates that the exam can only be attempted once"
+  },
+  "testContent": "Test content",
+  "@testContent": {
+    "description": "Label for the content of the test"
+  },
+  "numberOfTests": "Number of tests",
+  "@numberOfTests": {
+    "description": "Label for the number of tests available"
+  },
+  "downloadFail": "Download failed",
+  "@downloadFail": {
+    "description": "A message indicating that the download has failed"
+  },
+  "chooseTheCorrectWord": "Choose the correct word",
+  "@chooseTheCorrectWord": {
+    "description": "Instruction to choose the correct word"
+  },
+  "fillInTheGapWithCorrectWord": "Fill in the gap with the correct word:",
+  "@fillInTheGapWithCorrectWord": {
+    "description": "Instruction for fill gap questions"
+  },
+  "selectPart": "Select Part",
+  "@selectPart": {
+    "description": "Tooltip for part selector button"
+  },
+  "listeningSection": "Listening",
+  "@listeningSection": {
+    "description": "Listening section label"
+  },
+  "readingSection": "Reading",
+  "@readingSection": {
+    "description": "Reading section label"
+  },
+  "part": "Part {number}",
+  "@part": {
+    "description": "Part number label",
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "description": "The part number"
+      }
+    }
+  },
+  "trueOrFalse": "True or False",
+  "@trueOrFalse": {
+    "description": "True or False quiz type"
+  },
+  "matchSentencesWithPictures": "Match sentences with pictures",
+  "@matchSentencesWithPictures": {
+    "description": "Part 2 listening description"
+  },
+  "matchDialoguesWithPictures": "Match dialogues with pictures",
+  "@matchDialoguesWithPictures": {
+    "description": "Part 3 listening description"
+  },
+  "matchWithPictures": "Match with pictures",
+  "@matchWithPictures": {
+    "description": "Generic match pictures description"
+  },
+  "chooseTheRightAnswer": "Choose the right answer",
+  "@chooseTheRightAnswer": {
+    "description": "Choose sentence quiz instruction"
+  },
+  "fillInTheGapPart": "Fill in the gap",
+  "@fillInTheGapPart": {
+    "description": "Fill gap part description"
+  },
+  "chooseTheRightPictures": "Choose the right pictures",
+  "@chooseTheRightPictures": {
+    "description": "Reading choose pictures instruction"
+  },
+  "chooseTheRightSentences": "Choose the right sentences",
+  "@chooseTheRightSentences": {
+    "description": "Reading choose sentences instruction"
+  },
+  "unknownQuizType": "Unknown quiz type",
+  "@unknownQuizType": {
+    "description": "Error message for unknown quiz type"
+  },
+  "typeAdapter": "Type adapter: {value}",
+  "@typeAdapter": {
+    "description": "Debug info for type adapter",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "description": "The adapter type"
+      }
+    }
+  },
+  "noMoreQuestions": "No more questions",
+  "@noMoreQuestions": {
+    "description": "Message when no more questions available"
+  },
+  "noPictureOptionsAvailable": "No picture options available",
+  "@noPictureOptionsAvailable": {
+    "description": "Error message when picture options missing"
+  },
+  "noSentenceOptionsAvailable": "No sentence options available",
+  "@noSentenceOptionsAvailable": {
+    "description": "Error message when sentence options missing"
+  },
+  "finishExam": "Finish Exam",
+  "@finishExam": {
+    "description": "Button text to finish the exam"
+  },
+  "nextSection": "Next Section",
+  "@nextSection": {
+    "description": "Button text to go to next section"
+  },
+  "noGoBack": "No, go back",
+  "@noGoBack": {
+    "description": "A button to go back to the previous screen"
+  },
+  "pronounce": "Pronounce",
+  "@pronounce": {
+    "description": "Pronounce feature"
+  },
+  "practiceMakesPerfect": "Practice makes perfect",
+  "@practiceMakesPerfect": {
+    "description": "Practice makes perfect message"
+  },
+  "scorePronunciation": "Score pronunciation",
+  "@scorePronunciation": {
+    "description": "Score pronunciation header"
+  },
+  "analyzeAccuracyFluency": "Analyze accuracy and fluency with AI",
+  "@analyzeAccuracyFluency": {
+    "description": "Analyze accuracy and fluency description"
+  },
+  "watchPeoplePronounce": "Watch people pronounce",
+  "@watchPeoplePronounce": {
+    "description": "Watch people pronounce section"
+  },
+  "failedToInitialize": "Failed to initialize pronunciation engine",
+  "@failedToInitialize": {
+    "description": "Failed to initialize error message"
+  },
+  "noWordsAvailable": "No words available",
+  "@noWordsAvailable": {
+    "description": "No words available message"
+  },
+  "xminutes": "{value} minutes",
+  "@xminutes": {
+    "description": "The number of minutes",
+    "placeholders": {
+      "value": {
+        "type": "int",
+        "description": "The number of minutes"
+      }
+    }
+  },
+  "questionNumber": "Question {number}",
+  "@questionNumber": {
+    "description": "Label showing the current question number"
+  },
+  "finishQuiz": "Finish Quiz",
+  "@finishQuiz": {
+    "description": "Button text to finish the quiz"
+  },
+  "chooseTheCorrectAnswer": "Choose the correct answer",
+  "@chooseTheCorrectAnswer": {
+    "description": "Instruction to choose the correct answer"
+  },
+  "theCorrectAnswerIs": "The correct answer is {answer}.",
+  "@theCorrectAnswerIs": {
+    "description": "Message showing the correct answer"
+  },
+  "theCorrectAnswerIsPicture": "The correct answer is picture {number}.",
+  "@theCorrectAnswerIsPicture": {
+    "description": "Message showing the correct answer for picture quiz"
+  },
+  "theCorrectAnswerIsOption": "The correct answer is option {number}.",
+  "@theCorrectAnswerIsOption": {
+    "description": "Message showing the correct answer option number"
+  },
+  "trueAnswer": "True",
+  "@trueAnswer": {
+    "description": "True answer option"
+  },
+  "falseAnswer": "False",
+  "@falseAnswer": {
+    "description": "False answer option"
+  },
+  "attempts": "Attempts",
+  "@attempts": {
+    "description": "Label for attempts statistic"
+  },
+  "chooseTheCorrectSentence": "Choose the correct sentence:",
+  "@chooseTheCorrectSentence": {
+    "description": "Instruction to choose the correct sentence"
+  },
+  "fillInTheGap": "Fill in the gap with the correct word:",
+  "@fillInTheGap": {
+    "description": "Instruction to fill in the gap"
+  },
+  "mockExamTitle": "Mock Exam",
+  "@mockExamTitle": {
+    "description": "Title for mock exam"
+  },
+  "practiceExamEnvironment": "Practice exam environment",
+  "@practiceExamEnvironment": {
+    "description": "Subtitle for mock exam"
+  },
+  "realMockExamTitle": "Real Mock Exam",
+  "@realMockExamTitle": {
+    "description": "Title for real mock exam"
+  },
+  "simulatedRealExamEnvironment": "Simulated real exam environment",
+  "@simulatedRealExamEnvironment": {
+    "description": "Subtitle for real mock exam"
+  },
+  "newChineseExams": "New Chinese Exams",
+  "@newChineseExams": {
+    "description": "Title for new Chinese exams"
+  },
+  "latestExamFormat": "Latest exam format with comprehensive questions",
+  "@latestExamFormat": {
+    "description": "Subtitle for new Chinese exams"
+  },
+  "loginRequired": "Login Required",
+  "@loginRequired": {
+    "description": "Title for login required dialog"
+  },
+  "loginRequiredForExam": "You need to login to access this exam",
+  "@loginRequiredForExam": {
+    "description": "Message for login required for exam"
+  },
+  "loginRequiredForExamNumber": "You need to login to take exam #{examNumber}",
+  "@loginRequiredForExamNumber": {
+    "description": "Message for login required for specific exam number",
+    "placeholders": {
+      "examNumber": {
+        "type": "String",
+        "description": "The exam number"
+      }
+    }
+  },
+  "goBackButton": "Go Back",
+  "@goBackButton": {
+    "description": "Button text to go back"
+  },
+  "examCompleted": "Exam Completed",
+  "@examCompleted": {
+    "description": "Title when exam is completed"
+  },
+  "switchPart": "Switch Part?",
+  "@switchPart": {
+    "description": "Dialog title for switching part"
+  },
+  "switchPartMessage": "Your progress in the current part will be saved. Do you want to switch to another part?",
+  "@switchPartMessage": {
+    "description": "Message confirming part switch"
+  },
+  "switchE": "Switch",
+  "@switchE": {
+    "description": "Button text to confirm switch"
+  },
+  "current": "Current",
+  "@current": {
+    "description": "Label for current part/section"
+  },
+  "testListeningComprehension": "Test your listening comprehension skills",
+  "@testListeningComprehension": {
+    "description": "Description for listening section"
+  },
+  "testReadingComprehension": "Test your reading comprehension skills",
+  "@testReadingComprehension": {
+    "description": "Description for reading section"
+  },
+  "startSection": "Start {section}",
+  "@startSection": {
+    "description": "Button text to start a section",
+    "placeholders": {
+      "section": {
+        "type": "String",
+        "description": "The section name"
+      }
+    }
+  },
+  "incorrectTheCorrectAnswerIs": "Incorrect! The correct answer is {answer}",
+  "@incorrectTheCorrectAnswerIs": {
+    "description": "Message showing incorrect answer with correct one",
+    "placeholders": {
+      "answer": {
+        "type": "String",
+        "description": "The correct answer"
+      }
+    }
+  },
+  "questionLabel": "Question",
+  "@questionLabel": {
+    "description": "Generic question label"
+  },
+  "noSectionsAvailable": "No sections available in this exam",
+  "@noSectionsAvailable": {
+    "description": "Error message when exam has no sections"
+  },
+  "invalidSectionIndex": "Invalid section index: {current} / {total}",
+  "@invalidSectionIndex": {
+    "description": "Error message for invalid section index",
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "description": "Current index"
+      },
+      "total": {
+        "type": "int",
+        "description": "Total sections"
+      }
+    }
+  },
+  "noQuestionsInSection": "No questions available in section: {section}",
+  "@noQuestionsInSection": {
+    "description": "Error message when section has no questions",
+    "placeholders": {
+      "section": {
+        "type": "String",
+        "description": "Section name"
+      }
+    }
+  },
+  "noSectionAvailable": "No section available",
+  "@noSectionAvailable": {
+    "description": "Message displayed when no section is available"
+  },
+  "checkBackLaterForNewContent": "Check back later for new content",
+  "@checkBackLaterForNewContent": {
+    "description": "Message indicating that new content will be available later"
+  },
+  "selectTrueOrFalse": "Select true or false",
+  "@selectTrueOrFalse": {
+    "description": "Instruction to select true or false"
+  },
+  "chooseTheCorrectImage": "Choose the correct image",
+  "@chooseTheCorrectImage": {
+    "description": "Instruction to choose the correct image"
+  },
+  "selectCorrectSentence": "Select the correct sentence",
+  "@selectCorrectSentence": {
+    "description": "Instruction to select the correct sentence"
+  },
+  "completeTheBlank": "Complete the blank",
+  "@completeTheBlank": {
+    "description": "Instruction to complete the blank"
+  },
+  "matchPairCorrectly": "Match pair correctly",
+  "@matchPairCorrectly": {
+    "description": "Instruction to match pairs correctly"
+  },
+  "chooseOneAnswer": "Choose one answer",
+  "@chooseOneAnswer": {
+    "description": "Instruction to choose one answer"
+  },
+  "readingExercise": "Reading Exercise",
+  "@readingExercise": {
+    "description": "Label for reading exercise section"
+  },
+  "sets": "{count} sets",
+  "@sets": {
+    "description": "Number of exam sets",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "totalTimeI": "Time: {minutes} mins",
+  "@totalTimeI": {
+    "description": "Total time for exam",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "note": "Note",
+  "@note": {
+    "description": "Label for note button or empty note placeholder"
+  },
+  "noteDeleted": "Note deleted",
+  "@noteDeleted": {
+    "description": "Snackbar text shown when a note is deleted"
+  },
+  "noteSaved": "Note saved",
+  "@noteSaved": {
+    "description": "Snackbar text shown when a note is saved"
+  },
+  "synonym": "Synonym",
+  "@synonym": {
+    "description": "Label for synonym section"
+  },
+  "antonym": "Antonym",
+  "@antonym": {
+    "description": "Label for antonym section"
+  },
+  "image": "Image",
+  "@image": {
+    "description": "Label for image section"
+  },
+  "changeImage": "Change image",
+  "@changeImage": {
+    "description": "Button to change image"
+  },
+  "setsLabel": "Sets:",
+  "@setsLabel": {
+    "description": "Label for sets"
+  },
+  "downloadDictionary": "Download Dictionary",
+  "@downloadDictionary": {
+    "description": "Button label to download dictionary"
+  },
+  "dictionaryNotDownloadedTitle": "Dictionary Not Downloaded",
+  "@dictionaryNotDownloadedTitle": {
+    "description": "Title shown when dictionary is not downloaded"
+  },
+  "dictionaryNotDownloadedMessage": "Download the dictionary to view word details, examples and grammar",
+  "@dictionaryNotDownloadedMessage": {
+    "description": "Message prompting user to download the dictionary"
+  },
+  "mockExams": "Mock Exams",
+  "@mockExams": {
+    "description": "Mock exams study method"
+  }
+}
